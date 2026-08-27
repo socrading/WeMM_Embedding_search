@@ -1,0 +1,56 @@
+# ========== 模型与权重 ==========
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# ========== 虚拟环境 ==========
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ========== Python 缓存 ==========
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ========== 用户数据（图片向量库，不入库） ==========
+data/
+!data/.gitkeep
+
+# ========== 临时文件 ==========
+data/_tmp_uploads/
+log.txt
+*.log
+
+# ========== 备份与中间产物 ==========
+*.bak
+*.bak_fix*
+*.bak_*
+_backup_*/
+_snapshots/
+_backup_*
+
+# ========== 测试脚本 ==========
+_test_*.bat
+_test_*.py
+
+# ========== IDE 与编辑器 ==========
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========== 操作系统 ==========
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ========== Streamlit ==========
+.streamlit/secrets.toml
